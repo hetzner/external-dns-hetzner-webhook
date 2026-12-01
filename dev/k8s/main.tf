@@ -8,7 +8,7 @@ data "terraform_remote_state" "infra" {
 }
 
 module "k8s" {
-  source = "github.com/hetznercloud/kubernetes-dev-env//modules/k8s?ref=v0.11.0"
+  source = "github.com/hetznercloud/kubernetes-dev-env//modules/k8s?ref=v0.11.1"
 
   hcloud_token = var.hetzner_token
 
