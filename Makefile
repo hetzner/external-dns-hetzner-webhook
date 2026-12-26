@@ -1,4 +1,4 @@
-KUBERNETES_VERSION ?= 1.37.0 # renovate: datasource=github-releases depName=kubernetes-sigs/controller-tools extractVersion=^envtest-v(?<version>.+)$
+KUBERNETES_VERSION ?= 1.38.0 # renovate: datasource=github-releases depName=kubernetes-sigs/controller-tools extractVersion=^envtest-v(?<version>.+)$
 EXTERNAL_DNS_VERSION = v0.24.0 # renovate: datasource=github-releases depName=kubernetes-sigs/external-dns
 
 external-dns:
